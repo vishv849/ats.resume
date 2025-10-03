@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS Resume Analyzer - Get Your Score</title>
+    <link rel="stylesheet" href="ats-styles.css">
+    <link rel="stylesheet" href="walrus-theme.css">
+    <link rel="stylesheet" href="svg-animations.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="walrus-body">
+    <!-- Walrus Background Elements -->
+    <div class="walrus-bubbles-container">
+        <svg class="walrus-bubble-svg" style="top: 20%; left: 10%;" width="20" height="20" viewBox="0 0 20 20">
+            <circle class="walrus-bubble-path" cx="10" cy="10" r="8"/>
+        </svg>
+        <svg class="walrus-bubble-svg" style="top: 60%; right: 15%;" width="30" height="30" viewBox="0 0 30 30">
+            <circle class="walrus-bubble-path" cx="15" cy="15" r="12"/>
+        </svg>
+        <svg class="walrus-bubble-svg" style="bottom: 20%; left: 20%;" width="15" height="15" viewBox="0 0 15 15">
+            <circle class="walrus-bubble-path" cx="7.5" cy="7.5" r="6"/>
+        </svg>
+    </div>
+
+    <div class="walrus-wave-container">
+        <svg class="walrus-wave-svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path class="walrus-wave-path" d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25"/>
+            <path class="walrus-wave-path" d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5"/>
+            <path class="walrus-wave-path" d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"/>
+        </svg>
+    </div>
+
+    <header>
+        <nav class="navbar walrus-nav">
+            <div class="nav-container">
+                <h1 class="logo walrus-logo"><i class="fas fa-chart-line"></i> ATS Resume Analyzer</h1>
+                <p class="tagline">Get instant ATS compatibility scores</p>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <a href="login.html" class="walrus-gradient-text" style="font-weight: 600; cursor: pointer;">Login</a>
+                    <a href="signup.html" class="walrus-gradient-text" style="font-weight: 600; cursor: pointer;">Sign Up</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero walrus-hero">
+            <div class="hero-content">
+                <h2>Get Your ATS Resume Score</h2>
+                <p>Upload your resume and job description to get an instant ATS compatibility score with detailed feedback</p>
+                
+                <!-- Walrus SVG Animation -->
+                <div class="walrus-svg-container">
+                    <svg class="walrus-svg" viewBox="0 0 100 100">
+                        <path class="walrus-path" d="M30,60 Q50,40 70,60" stroke="#63b3ed"/>
+                        <path class="walrus-path walrus-animation-delay-1" d="M25,65 Q35,70 30,75 Q25,80 20,75 Q15,70 25,65" stroke="#3182ce"/>
+                        <path class="walrus-path walrus-animation-delay-2" d="M75,65 Q85,70 80,75 Q75,80 70,75 Q65,70 75,65" stroke="#3182ce"/>
+                        <circle class="walrus-path walrus-animation-delay-3" cx="40" cy="55" r="3" stroke="#2c5282"/>
+                        <circle class="walrus-path walrus-animation-delay-4" cx="60" cy="55" r="3" stroke="#2c5282"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="analyzer-section reveal stagger-1">
+            <div class="container">
+                <div class="analyzer-grid">
+                    <div class="upload-panel walrus-glass card-hover">
+                        <h3 class="walrus-gradient-text"><i class="fas fa-upload"></i> Upload Resume</h3>
+                        
+                        <!-- Document Upload Animation -->
+                        <div class="walrus-document-svg">
+                            <svg viewBox="0 0 100 100">
+                                <path class="walrus-document-path" d="M25,20 L75,20 L85,30 L85,80 L15,80 L15,30 Z" stroke="#3182ce"/>
+                                <path class="walrus-document-path walrus-animation-delay-1" d="M25,20 L25,30 L85,30" stroke="#63b3ed"/>
+                                <path class="walrus-document-path walrus-animation-delay-2" d="M30,45 L70,45" stroke="#2c5282"/>
+                                <path class="walrus-document-path walrus-animation-delay-3" d="M30,55 L70,55" stroke="#2c5282"/>
+                                <path class="walrus-document-path walrus-animation-delay-4" d="M30,65 L70,65" stroke="#2c5282"/>
+                            </svg>
+                        </div>
+                        
+                        <div class="upload-area walrus-upload" id="upload-area">
+                            <i class="fas fa-cloud-upload-alt walrus-float"></i>
+                            <p class="fade-in">Drag & drop your resume PDF, DOC, or DOCX file</p>
+                            <input type="file" id="resume-upload" accept=".pdf,.doc,.docx" hidden>
+                            <div class="file-info" id="file-info"></div>
+                        </div>
+
+                        <h4 class="fade-in"><i class="fas fa-briefcase"></i> Job Description</h4>
+                        <textarea id="job-description" class="walrus-textarea" placeholder="Paste the job description here for targeted analysis..." rows="6"></textarea>
+                        
+                        <div class="options fade-in">
+                            <label>
+                                <input type="checkbox" id="include-formatting"> Include formatting analysis
+                            </label>
+                            <label>
+                                <input type="checkbox" id="include-keywords"> Include keyword matching
+                            </label>
+                        </div>
+
+                        <button class="walrus-btn" onclick="analyzeResume()" id="analyze-btn">
+                            <i class="fas fa-search"></i> Analyze ATS Score
+                        </button>
+                        
+                        <!-- Loading Animation Container -->
+                        <div id="loading-animation" style="display: none; text-align: center;">
+                            <div class="walrus-loading-circle">
+                                <svg viewBox="0 0 60 60">
+                                    <circle class="walrus-loading-path" cx="30" cy="30" r="25"/>
+                                </svg>
+                            </div>
+                            <p>Analyzing your resume...</p>
+                        </div>
+                    </div>
+
+                    <div class="results-panel walrus-glass card-hover" id="results-panel" style="display: none;">
+                        <h3 class="walrus-gradient-text"><i class="fas fa-chart-pie"></i> ATS Analysis Results</h3>
+                        
+                        <div class="score-overview">
+                            <div class="walrus-score pulse">
+                                <span id="overall-score">0</span>
+                                <small>/100</small>
+                            </div>
+                            <div class="score-label">
+                                <span id="score-status" class="walrus-gradient-text">Ready to analyze</span>
+                            </div>
+                        </div>
+
+                        <div class="score-breakdown">
+                            <h4>Detailed Breakdown</h4>
+                            
+                            <div class="score-item">
+                                <div class="score-item-header">
+                                    <span><i class="fas fa-key"></i> Keywords Match</span>
+                                    <span class="score-value" id="keywords-score">0%</span>
+                                </div>
+                                <div class="walrus-progress">
+                                    <div class="walrus-progress-bar" id="keywords-progress"></div>
+                                </div>
+                                <div class="keywords-list" id="keywords-list"></div>
+                            </div>
+
+                            <div class="score-item">
+                                <div class="score-item-header">
+                                    <span><i class="fas fa-paint-brush"></i> Formatting</span>
+                                    <span class="score-value" id="formatting-score">0%</span>
+                                </div>
+                                <div class="walrus-progress">
+                                    <div class="walrus-progress-bar" id="formatting-progress"></div>
+                                </div>
+                                <div class="formatting-feedback" id="formatting-feedback"></div>
+                            </div>
+
+                            <div class="score-item">
+                                <div class="score-item-header">
+                                    <span><i class="fas fa-list"></i> Section Completeness</span>
+                                    <span class="score-value" id="sections-score">0%</span>
+                                </div>
+                                <div class="walrus-progress">
+                                    <div class="walrus-progress-bar" id="sections-progress"></div>
+                                </div>
+                                <div class="sections-feedback" id="sections-feedback"></div>
+                            </div>
+
+                            <div class="score-item">
+                                <div class="score-item-header">
+                                    <span><i class="fas fa-eye"></i> Readability</span>
+                                    <span class="score-value" id="readability-score">0%</span>
+                                </div>
+                                <div class="walrus-progress">
+                                    <div class="walrus-progress-bar" id="readability-progress"></div>
+                                </div>
+                                <div class="readability-feedback" id="readability-feedback"></div>
+                            </div>
+                        </div>
+
+                        <div class="improvements-section walrus-card">
+                            <h4><i class="fas fa-lightbulb"></i> Improvement Suggestions</h4>
+                            <div id="improvements-list"></div>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="walrus-btn" onclick="downloadReport()" style="background: #95a5a6;">
+                                <i class="fas fa-download"></i> Download Report
+                            </button>
+                            <button class="walrus-btn" onclick="analyzeAnother()">
+                                <i class="fas fa-redo"></i> Analyze Another
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works reveal stagger-2">
+            <div class="container">
+                <h3 class="walrus-gradient-text">How ATS Scoring Works</h3>
+                <div class="features-grid">
+                    <div class="feature walrus-glass card-hover reveal stagger-1">
+                        <i class="fas fa-key walrus-float"></i>
+                        <h4>Keyword Analysis</h4>
+                        <p>Matches your resume keywords against job description requirements</p>
+                    </div>
+                    <div class="feature walrus-glass card-hover reveal stagger-2">
+                        <i class="fas fa-paint-brush walrus-float"></i>
+                        <h4>Formatting Check</h4>
+                        <p>Ensures ATS-friendly formatting without complex layouts</p>
+                    </div>
+                    <div class="feature walrus-glass card-hover reveal stagger-3">
+                        <i class="fas fa-list walrus-float"></i>
+                        <h4>Section Analysis</h4>
+                        <p>Checks for complete sections like experience, education, and skills</p>
+                    </div>
+                    <div class="feature walrus-glass card-hover reveal stagger-4">
+                        <i class="fas fa-eye walrus-float"></i>
+                        <h4>Readability Score</h4>
+                        <p>Analyzes sentence structure and clarity for both ATS and human readers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="walrus-footer reveal">
+        <div class="container">
+            <p class="fade-in">&copy; 2024 ATS Resume Analyzer. Helping job seekers optimize their resumes for success.</p>
+        </div>
+    </footer>
+
+    <!-- Success Animation Template (Hidden) -->
+    <div id="success-animation" style="display: none;">
+        <div class="walrus-success-animation">
+            <svg viewBox="0 0 100 100">
+                <circle class="walrus-success-circle" cx="50" cy="50" r="40"/>
+                <path class="walrus-success-check" d="M30,50 L45,65 L70,35"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Error Animation Template (Hidden) -->
+    <div id="error-animation" style="display: none;">
+        <div class="walrus-error-animation">
+            <svg viewBox="0 0 100 100">
+                <circle class="walrus-error-circle" cx="50" cy="50" r="40"/>
+                <path class="walrus-error-cross" d="M35,35 L65,65 M65,35 L35,65"/>
+            </svg>
+        </div>
+    </div>
+
+    <script src="ats-analyzer.js"></script>
+    <script src="cursor-effects.js"></script>
+</body>
+</html>
